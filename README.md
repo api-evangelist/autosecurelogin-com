@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ASL AI Hub is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://autosecurelogin.com/
+ASL AI Hub provides AI-driven solutions for secure login and authentication workflows. The platform offers tools for biometric verification, adaptive risk assessment, and seamless integration with existing identity management systems. It aims to enhance security while maintaining user convenience across web and mobile applications, supporting enterprises in protecting access to critical resources.
+
+**Areas:** Company · Authentication · AI · Security · Login
+
+## ASL AI Hub on APIs.io
+
+Everything profiled for ASL AI Hub is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/autosecurelogin-com/](https://apis.io/providers/autosecurelogin-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Auto Secure Login API](https://apis.io/apis/autosecurelogin-com/auto-secure-login-api/) — API for ASL AI Hub providing AI-driven secure login and authentication workflows. Documentation is at https://autosecurelogin.com/guides/.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ASL AI Hub Domain Security](https://apis.io/security/autosecurelogin-com/autosecurelogin-com-domain-security/)
+- [ASL AI Hub Vulnerability Disclosure](https://apis.io/security/autosecurelogin-com/autosecurelogin-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ASL AI Hub Plans Pricing](https://apis.io/plans/autosecurelogin-com/autosecurelogin-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://autosecurelogin.com/)
+- [Documentation](https://autosecurelogin.com/guides/)
+- [Pricing](https://autosecurelogin.com/pricing.html)
+- [Support](https://support.autosecurelogin.com)
+- [Terms of service](https://autosecurelogin.com/terms.html)
+- [Privacy policy](https://autosecurelogin.com/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 22.0** — emerging · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 14.0 |
+| Access clarity | 48.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/autosecurelogin-com/](https://apis.io/providers/autosecurelogin-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ASL AI Hub: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/autosecurelogin-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
